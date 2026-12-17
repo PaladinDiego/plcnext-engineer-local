@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "plcnext-engineer": {
+      "command": "python",
+      "args": [
+        "scripts/plcnext.py",
+        "serve"
+      ]
+    }
+  }
+}

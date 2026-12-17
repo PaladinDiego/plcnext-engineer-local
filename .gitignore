@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.pcwex
+*.pcweax
+*.pxctx
+*.log
+*.tmp
+*.zip
+.codex/
+.idea/
+.vscode/
